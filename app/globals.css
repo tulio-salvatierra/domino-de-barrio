@@ -146,3 +146,5 @@
 .in-game .result h2{font-size:24px;margin:8px 0}.in-game .result p{font-size:14px;line-height:1.5}.in-game .result .result-emblem{font-size:28px;margin-bottom:6px}.in-game .points-award{font-size:24px;margin:10px 0}
 .revealed-hands{margin:12px 0;font-size:12px}.revealed-hands summary{cursor:pointer;min-height:36px;padding:8px}.in-game .reveal{max-height:28dvh;overflow:auto;gap:6px;margin:8px 0}.in-game .reveal>div{padding:6px}.in-game .result>.primary{position:sticky;bottom:0;min-height:44px;max-width:100%;font-size:12px}
 .in-game .result-confetti{pointer-events:none}
+
+.in-game .table-expand{display:inline-flex;position:absolute;right:12px;top:72px;z-index:5;min-height:36px;margin:0;padding:5px 8px;font-size:10px;box-shadow:none}
