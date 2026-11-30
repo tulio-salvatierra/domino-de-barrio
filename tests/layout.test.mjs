@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const source=ts.transpileModule(readFileSync(new URL('../lib/table-layout.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
+const {tableLayout}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+const deck=[];for(let a=0;a<=6;a++)for(let b=a;b<=6;b++)deck.push({id:a+'-'+b,a,b});
+test('tile positions are stable as the chain grows',()=>{const full=tableLayout(deck,3);for(let n=1;n<=28;n++)assert.deepEqual(tableLayout(deck.slice(0,n),3),full.slice(0,n));assert.notDeepEqual(tableLayout(deck,3),tableLayout(deck,4));});
+test('horizontal doubles are crosswise and main tiles have small angle variation',()=>{const positions=tableLayout(deck.slice(0,5),1);assert.ok(Math.abs(positions[0].angle-Math.PI/2)<.03);assert.ok(positions.slice(1).every(p=>Math.abs(p.angle)<.03));});
+test('2000 full tile chains fit on the canvas without non-adjacent overlap',()=>{for(let hand=1;hand<=2000;hand++){let seed=hand;const random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};const d=[...deck];for(let i=27;i>0;i--){const j=Math.floor(random()*(i+1));[d[i],d[j]]=[d[j],d[i]];}const placed=tableLayout(d,hand);for(const p of placed){const hx=Math.abs(Math.cos(p.angle))*29+Math.abs(Math.sin(p.angle))*14,hy=Math.abs(Math.sin(p.angle))*29+Math.abs(Math.cos(p.angle))*14;assert.ok(p.x-hx>=0&&p.x+hx<=720&&p.y-hy>=0&&p.y+hy<=480,JSON.stringify({hand,p}));}for(let i=0;i<placed.length;i++)for(let j=i+2;j<placed.length;j++){const a=placed[i],b=placed[j];const hx=p=>Math.abs(Math.cos(p.angle))*29+Math.abs(Math.sin(p.angle))*14,hy=p=>Math.abs(Math.sin(p.angle))*29+Math.abs(Math.cos(p.angle))*14;assert.ok(Math.abs(a.x-b.x)>hx(a)+hx(b)||Math.abs(a.y-b.y)>hy(a)+hy(b),JSON.stringify({hand,i,j,a,b}));}}});
+
+test('both arms preserve every existing position when new tiles prepend or append',()=>{for(let hand=1;hand<=80;hand++){const anchor=deck[13],chain=[anchor],remaining=deck.filter(t=>t.id!==anchor.id);let previous=tableLayout(chain,hand,anchor.id);for(let i=0;i<remaining.length;i++){if((i+hand)%3)chain.unshift(remaining[i]);else chain.push(remaining[i]);const next=tableLayout(chain,hand,anchor.id);for(const old of previous)assert.deepEqual(next.find(p=>p.id===old.id),old);previous=next;}for(const p of previous)assert.ok(p.x>=29&&p.x<=691&&p.y>=14&&p.y<=466);}});

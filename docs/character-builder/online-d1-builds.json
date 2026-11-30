@@ -1,0 +1,14 @@
+{
+  "baselineCommit": "e727b04b695408482f36fe270483dece749103a7",
+  "builds": {
+    "A-original": {
+      "artifactTreeSha256": "7a203ceff7fd7c9c1a9a03bda7fd7ea4c76d02c88cc2f8771e1fc22095ea9c24"
+    },
+    "B-activated": {
+      "artifactTreeSha256": "5ae33775ff1eb971f69976444f815e5a10027ec5fc84567e90bbafee7a17f4eb"
+    },
+    "C-rollback": {
+      "artifactTreeSha256": "7da234fc963af6f1d88fedb8dcc41ab45dca05732c50d392878121419c0ff6a3"
+    }
+  }
+}

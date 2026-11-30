@@ -1,0 +1,22 @@
+✔ animation save revalidates changed crop and removed source without mutating the assignment (0.4345ms)
+ℹ tests 119
+ℹ suites 0
+ℹ pass 119
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1743.886959
+  ? Some routes could not be classified. vinext currently uses static analysis
+    and cannot detect dynamic API usage (headers(), cookies(), etc.) at build time.
+    Automatic classification will be improved in a future release.
+
+  Build complete. Run `vinext start` to start the production server.
+
+✨ Read 30 files from the assets directory /private/tmp/domino-source-DTVR6y/.cloudflare-free/client
+Total Upload: 1415.12 KiB / gzip: 353.95 KiB
+Your Worker has access to the following bindings:
+Binding                             Resource         
+env.DB (domino-de-barrio-free)      D1 Database      
+
+--dry-run: exiting now.

@@ -1,0 +1,23 @@
+{
+  "sourceCommit": "4c942f7725e46a14919ed14c9ad957149f78e806",
+  "builds": {
+    "A-original": {
+      "artifactTreeSha256": "ca7e6cdac9bce8422e5a64f032db7ca2cf1de8987cdea142eb53904e5e2a96dc",
+      "pageChunks": [
+        "page-CBkKmaBF.js"
+      ]
+    },
+    "B-activated": {
+      "artifactTreeSha256": "b35e9a6c4a81b2a619e96ad3d5fba799fb53844abce675546fa1662f1064fc14",
+      "pageChunks": [
+        "page-DLrB_rD4.js"
+      ]
+    },
+    "C-rollback": {
+      "artifactTreeSha256": "975b647be55a8b83eb923a21a11bc43d547013d649766c5c5b7d5685ab00750d",
+      "pageChunks": [
+        "page-CeXVtv8c.js"
+      ]
+    }
+  }
+}

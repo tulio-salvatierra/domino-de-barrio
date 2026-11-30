@@ -1,0 +1,36 @@
+{
+  "publicHomeAndRoomCreation": "passed through normal browser UI",
+  "syntheticRoom": "03MSX4R",
+  "privateRoutes": [
+    {
+      "path": "/admin",
+      "status": 503,
+      "spoofedIdentityRejected": true
+    },
+    {
+      "path": "/api/admin/stats",
+      "status": 503,
+      "spoofedIdentityRejected": true
+    },
+    {
+      "path": "/character-builder",
+      "status": 503,
+      "spoofedIdentityRejected": true
+    },
+    {
+      "path": "/%61dmin",
+      "status": 503,
+      "spoofedIdentityRejected": true
+    },
+    {
+      "path": "/signin-with-chatgpt",
+      "status": 503,
+      "spoofedIdentityRejected": true
+    }
+  ],
+  "closedRoom": {
+    "requestsAtCheckpoint": 5,
+    "requestsAfterIndependentChecks": 5,
+    "recurringPollingStopped": true
+  }
+}

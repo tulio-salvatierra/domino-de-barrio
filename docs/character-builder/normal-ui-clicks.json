@@ -1,0 +1,90 @@
+[
+  {
+    "who": "partner-A",
+    "tile": "85 checkbox Description: Ficha 2-5, Value: 0",
+    "side": "93 button ← EXTREMO 5 ✦"
+  },
+  {
+    "who": "host-B",
+    "tile": "47 checkbox Description: Ficha 0-2, Value: 0"
+  },
+  {
+    "who": "partner-A",
+    "tile": "86 checkbox Description: Ficha 3-3, Value: 0"
+  },
+  {
+    "who": "host-B",
+    "tile": "49 checkbox Description: Ficha 2-6, Value: 0"
+  },
+  {
+    "who": "partner-A",
+    "tile": "88 checkbox Description: Ficha 4-6, Value: 0"
+  },
+  {
+    "who": "host-B",
+    "tile": "48 checkbox Description: Ficha 1-3, Value: 0"
+  },
+  {
+    "who": "partner-A",
+    "tile": "90 checkbox Description: Ficha 1-6, Value: 0"
+  },
+  {
+    "who": "host-B",
+    "tile": "50 checkbox Description: Ficha 3-4, Value: 0"
+  },
+  {
+    "who": "host-C",
+    "tile": "46 checkbox Description: Ficha 3-6, Value: 0"
+  },
+  {
+    "who": "partner-C",
+    "tile": "53 checkbox Description: Ficha 0-5, Value: 0"
+  },
+  {
+    "who": "host-C",
+    "tile": "47 checkbox Description: Ficha 0-6, Value: 0"
+  },
+  {
+    "who": "partner-C",
+    "tile": "55 checkbox Description: Ficha 1-4, Value: 0",
+    "side": "63 button ← EXTREMO 4 ✦"
+  },
+  {
+    "who": "host-C",
+    "tile": "52 checkbox Description: Ficha 2-5, Value: 0"
+  },
+  {
+    "who": "partner-C",
+    "tile": "56 checkbox Description: Ficha 1-3, Value: 0",
+    "side": "63 button ← EXTREMO 1 ✦"
+  },
+  {
+    "who": "host-C",
+    "tile": "48 checkbox Description: Ficha 0-4, Value: 0"
+  },
+  {
+    "who": "partner-C",
+    "tile": "57 checkbox Description: Ficha 0-1, Value: 0"
+  },
+  {
+    "who": "host-C",
+    "tile": "50 checkbox Description: Ficha 5-5, Value: 0"
+  },
+  {
+    "who": "partner-C",
+    "tile": "54 checkbox Description: Ficha 0-2, Value: 0"
+  },
+  {
+    "who": "host-C",
+    "tile": "51 checkbox Description: Ficha 5-6, Value: 0"
+  },
+  {
+    "who": "partner-C",
+    "tile": "58 checkbox Description: Ficha 3-4, Value: 0"
+  },
+  {
+    "who": "host-C-final",
+    "tile": "46 checkbox Description: Ficha 4-6, Value: 0",
+    "side": "50 button ← EXTREMO 6 ✦"
+  }
+]

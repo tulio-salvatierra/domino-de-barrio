@@ -1,0 +1,24 @@
+{
+  "assets": {
+    "files": 24,
+    "totalBytes": 2091881,
+    "largestBytes": 530353,
+    "largestPath": "_next/static/chunks/studio-DGag1uUu.js",
+    "freeMaxFiles": 20000,
+    "freeMaxFileBytes": 26214400
+  },
+  "serverTreeBytes": 1622444,
+  "dryRunUploadKiB": 1415.12,
+  "dryRunGzipKiB": 353.95,
+  "freeUncompressedMaxMiB": 64,
+  "dryRunPassed": true,
+  "edgeCpuAndStartupVerified": false,
+  "accountAuthenticated": false,
+  "resourcesCreated": false,
+  "deploymentPerformed": false,
+  "standaloneArchive": {
+    "path": "/private/tmp/domino-cloudflare-free-ready.zip",
+    "bytes": 1594950,
+    "sha256": "67497f50c6a70dd54f24e73eabdcc311ae26c2795b91f6206c1f3b8d768516d2"
+  }
+}

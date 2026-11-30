@@ -1,0 +1,14 @@
+"use client";
+import {useEffect,useState} from 'react';
+import {assertClientRevisions} from '../../lib/characters/compatibility';
+import {CHARACTER_REVISIONS} from '../../lib/characters/revisions';
+import {requireStudioWriter,checkStudioWriter,STUDIO_WRITER_VERSION,writerProtocolKey} from '../../lib/characters/writer-protocol';
+const label='BUILD_LABEL',owner='isolated-mixed-build-v27',pinsKey='ddb-qa-mixed-pins-v27',editsKey='ddb-qa-mixed-edits-v27';
+const refs=CHARACTER_REVISIONS.active.map(({id,revision})=>({id,revision}));
+export default function MixedBuildQA(){
+ const [result,setResult]=useState('Ready'),[notice,setNotice]=useState('No storage event yet');
+ useEffect(()=>{const receive=(e:StorageEvent)=>{if(e.key===writerProtocolKey(owner)){try{checkStudioWriter(localStorage,owner);setNotice('Writer remains compatible');}catch(e){setNotice(String(e));}}else if(e.key===pinsKey)setNotice('Table pins changed in another build');};window.addEventListener('storage',receive);return()=>window.removeEventListener('storage',receive);},[]);
+ async function write(){try{await navigator.locks.request('ddb-studio-write:'+owner,()=>{requireStudioWriter(localStorage,owner);localStorage.setItem(editsKey,label);});setResult('Saved by '+label+'; floor '+checkStudioWriter(localStorage,owner)?.minimumWriter);}catch(e){setResult('Blocked: '+String(e));}}
+ function read(){try{const pins=JSON.parse(localStorage.getItem(pinsKey)||'null');const resolved=assertClientRevisions({players:[0,1,2,3].map(character=>({character})),hand:1,characterRevisions:pins});setResult('Read table: '+resolved.map(r=>r.id+'@'+r.revision).join(', '));}catch(e){setResult('Blocked: '+String(e));}}
+ return <main style={{padding:30,maxWidth:900,color:'#fff',background:'#182332',minHeight:'100vh',fontSize:18}}><h1>{label}</h1><p>Compiled writer {STUDIO_WRITER_VERSION}; active {refs.map(r=>r.id+'@'+r.revision).join(', ')}</p><p>Isolated synthetic data. No real owner identity or production changes.</p><div style={{display:'flex',gap:12,flexWrap:'wrap'}}><button onClick={()=>{localStorage.setItem(pinsKey,JSON.stringify(refs));setResult('Pinned '+refs[0].id+'@'+refs[0].revision);}}>Pin active table</button><button onClick={read}>Read pinned table</button><button onClick={write}>Save isolated edit</button><button onClick={()=>setResult('Retained edit: '+localStorage.getItem(editsKey)+'; protocol: '+localStorage.getItem(writerProtocolKey(owner)))}>Inspect retained storage</button><button onClick={()=>{[pinsKey,editsKey,writerProtocolKey(owner)].forEach(k=>localStorage.removeItem(k));setResult('Isolated QA data removed');}}>Clean isolated QA data</button></div><h2>Result</h2><p role="status">{result}</p><h2>Cross-tab notice</h2><p>{notice}</p></main>;
+}

@@ -1,0 +1,664 @@
+[
+  {
+    "checkpoint": "after-A-before-B-requests",
+    "database": "/private/tmp/domino-d1-state-v28/v3/d1/miniflare-D1DatabaseObject/faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "02AZ783",
+        "revision": 2,
+        "phase": "playing",
+        "hand": 1,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-5",
+          "5-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "stateSha256": "1361430449e94d781db078990a5525fb454389009f309497f1e6a931df5a0422"
+      }
+    ]
+  },
+  {
+    "checkpoint": "after-B-before-rollback",
+    "database": "/private/tmp/domino-d1-state-v28/v3/d1/miniflare-D1DatabaseObject/faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "02AZ783",
+        "revision": 6,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "5-6",
+          "4-5"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "stateSha256": "9ac9901704645aa2c179043cf945d157e603553de03b23a2366b9c8c1620db60"
+      },
+      {
+        "code": "1E6KNQO",
+        "revision": 2,
+        "phase": "playing",
+        "hand": 1,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "f198dc41159513ee65ae50d97da29c5d2519a89dd75b8c2d2cbbf3530644cbb7"
+      }
+    ]
+  },
+  {
+    "checkpoint": "after-rollback-reads-before-moves",
+    "database": "/private/tmp/domino-d1-state-v28/v3/d1/miniflare-D1DatabaseObject/faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "02AZ783",
+        "revision": 6,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "5-6",
+          "4-5"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "stateSha256": "9ac9901704645aa2c179043cf945d157e603553de03b23a2366b9c8c1620db60"
+      },
+      {
+        "code": "1E6KNQO",
+        "revision": 2,
+        "phase": "playing",
+        "hand": 1,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "f198dc41159513ee65ae50d97da29c5d2519a89dd75b8c2d2cbbf3530644cbb7"
+      }
+    ]
+  },
+  {
+    "checkpoint": "after-C-before-guarded-A",
+    "database": "/private/tmp/domino-d1-state-v28/v3/d1/miniflare-D1DatabaseObject/faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "02AZ783",
+        "revision": 6,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "5-6",
+          "4-5"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "stateSha256": "9ac9901704645aa2c179043cf945d157e603553de03b23a2366b9c8c1620db60"
+      },
+      {
+        "code": "1710CZG",
+        "revision": 2,
+        "phase": "playing",
+        "hand": 1,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "5-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "d995716d79fcf1562b81ea5de0e6efdd1d619e6b22579469199f81cb918d07b0"
+      },
+      {
+        "code": "1E6KNQO",
+        "revision": 8,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "3-6",
+          "2-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "d4d0db8881a4e1a39d4d65661c9e0c158630aca77523038c1f350ff66d10f70d"
+      }
+    ]
+  },
+  {
+    "checkpoint": "after-guarded-A-rejection",
+    "database": "/private/tmp/domino-d1-state-v28/v3/d1/miniflare-D1DatabaseObject/faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "02AZ783",
+        "revision": 6,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "5-6",
+          "4-5"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "stateSha256": "9ac9901704645aa2c179043cf945d157e603553de03b23a2366b9c8c1620db60"
+      },
+      {
+        "code": "1710CZG",
+        "revision": 2,
+        "phase": "playing",
+        "hand": 1,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "5-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "d995716d79fcf1562b81ea5de0e6efdd1d619e6b22579469199f81cb918d07b0"
+      },
+      {
+        "code": "1E6KNQO",
+        "revision": 8,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "3-6",
+          "2-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "d4d0db8881a4e1a39d4d65661c9e0c158630aca77523038c1f350ff66d10f70d"
+      }
+    ]
+  },
+  {
+    "checkpoint": "after-final-server-rejection",
+    "database": "/private/tmp/domino-d1-state-v28/v3/d1/miniflare-D1DatabaseObject/faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "02AZ783",
+        "revision": 6,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "5-6",
+          "4-5"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "stateSha256": "9ac9901704645aa2c179043cf945d157e603553de03b23a2366b9c8c1620db60"
+      },
+      {
+        "code": "1710CZG",
+        "revision": 2,
+        "phase": "playing",
+        "hand": 1,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "5-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "d995716d79fcf1562b81ea5de0e6efdd1d619e6b22579469199f81cb918d07b0"
+      },
+      {
+        "code": "1E6KNQO",
+        "revision": 8,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "3-6",
+          "2-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "d4d0db8881a4e1a39d4d65661c9e0c158630aca77523038c1f350ff66d10f70d"
+      }
+    ]
+  },
+  {
+    "checkpoint": "restored-compatible-server-and-move",
+    "database": "/private/tmp/domino-d1-state-v28/v3/d1/miniflare-D1DatabaseObject/faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "02AZ783",
+        "revision": 6,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "5-6",
+          "4-5"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          6
+        ],
+        "stateSha256": "9ac9901704645aa2c179043cf945d157e603553de03b23a2366b9c8c1620db60"
+      },
+      {
+        "code": "1710CZG",
+        "revision": 2,
+        "phase": "playing",
+        "hand": 1,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "5-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          6,
+          7
+        ],
+        "stateSha256": "d995716d79fcf1562b81ea5de0e6efdd1d619e6b22579469199f81cb918d07b0"
+      },
+      {
+        "code": "1E6KNQO",
+        "revision": 9,
+        "phase": "playing",
+        "hand": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "5-6",
+          "3-5",
+          "3-6",
+          "2-6",
+          "0-2",
+          "0-5"
+        ],
+        "counts": [
+          6,
+          5,
+          5,
+          6
+        ],
+        "stateSha256": "2634b6a9c7563af8f986dd624f57b0fc07fe30ff757e3779fbbf5afd000b8252"
+      }
+    ]
+  }
+]

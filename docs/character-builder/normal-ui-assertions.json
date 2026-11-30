@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checkpointCount": 11,
+  "checks": [
+    "exact pre/post upgrade room state",
+    "exact incompatible/read-only rollback state",
+    "unchanged seats and session token hashes",
+    "monotonic room revisions",
+    "28 tiles conserved",
+    "revision-1 pins retained in new-server second hand",
+    "revision-2 pins retained in rollback second hand",
+    "D1 integrity and foreign keys",
+    "both synthetic rooms closed"
+  ]
+}

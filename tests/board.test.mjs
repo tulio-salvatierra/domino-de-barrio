@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
+import {pathToFileURL} from 'node:url';
+import {createElement} from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import ts from 'typescript';
+const require=createRequire(import.meta.url),options={module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX};
+const encode=s=>'data:text/javascript;base64,'+Buffer.from(s).toString('base64');
+const layout=encode(ts.transpileModule(readFileSync(new URL('../lib/table-layout.ts',import.meta.url),'utf8'),{compilerOptions:options}).outputText);
+const source=readFileSync(new URL('../app/board.tsx',import.meta.url),'utf8').replace("'../lib/table-layout'",JSON.stringify(layout));
+const js=ts.transpileModule(source,{compilerOptions:options}).outputText.replace('"react/jsx-runtime"',JSON.stringify(pathToFileURL(require.resolve('react/jsx-runtime')).href));
+const {default:Board}=await import(encode(js));
+const deck=[];for(let a=0;a<=6;a++)for(let b=a;b<=6;b++)deck.push({id:a+'-'+b,a,b});
+test('table tiles and all pips render without a canvas or drawing effect',()=>{for(const n of [0,1,7,14,28]){const tiles=deck.slice(0,n),markup=renderToStaticMarkup(createElement(Board,{tiles,hand:1}));assert.ok(markup.startsWith('<svg'));assert.ok(!markup.includes('<canvas'));assert.equal((markup.match(/data-tile=/g)||[]).length,n);const expected=tiles.reduce((sum,t)=>sum+4+t.a+t.b,0);assert.equal((markup.match(/<rect /g)||[]).length,expected);for(const t of tiles)assert.ok(markup.includes(`data-tile="${t.id}"`));assert.ok(/viewBox="[-.0-9 ]+"/.test(markup));}});

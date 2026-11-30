@@ -1,0 +1,16 @@
+{
+  "budgetRequestsPerDay": 80000,
+  "reservedDailyRequests": 20000,
+  "fourHumanPollingRequestsPerTableHour": 6300.0,
+  "twoHumanPollingRequestsPerTableHour": 2700.0,
+  "conservativeActionAndRefreshOverheadPerHour": 3600.0,
+  "fourHumanConservativeTableHoursPerDay": 8.080808080808081,
+  "suggestedInitialFourHumanTableHoursPerDay": 6,
+  "notConcurrentTables": true,
+  "assumptions": [
+    "Dedicated remaining account quota",
+    "Additional actor refresh before every action is conservative and overlaps normal polling",
+    "No bots, abusive traffic, unrelated account traffic, SSR loads or admin activity included; reserve covers some extra usage",
+    "CPU/startup/memory on Cloudflare not certified"
+  ]
+}

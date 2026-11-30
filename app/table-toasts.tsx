@@ -1,0 +1,3 @@
+import type {TableNotice} from '../lib/table-notifications';
+export type Toast=TableNotice&{id:number};
+export default function TableToasts({items,onDismiss}:{items:Toast[];onDismiss:(id:number)=>void}){return <aside className="table-toasts" aria-label="Avisos de la mesa" aria-live="polite" aria-atomic="false" aria-relevant="additions text">{items.map(t=><div className={'table-toast toast-'+t.kind} key={t.id}><span className="toast-symbol" aria-hidden="true">{t.kind==='success'?'✓':t.kind==='warning'?'!':'◆'}</span><div><strong>{t.title}</strong><p>{t.detail}</p></div><button aria-label={'Descartar aviso: '+t.title} onClick={()=>onDismiss(t.id)}>✕</button></div>)}</aside>;}

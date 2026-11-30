@@ -1,0 +1,1309 @@
+[
+  {
+    "checkpoint": "A-after-first-ui-play",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 4,
+        "phase": "playing",
+        "hand": 1,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-6",
+          "6-6"
+        ],
+        "counts": [
+          6,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "40f26b767bf1d9a6fa8bb3efb3ed8b09ef120d143d61b91f0fa1981bfc4305ff",
+        "stateSha256": "0dec7dc44205199b813766f108f2494910a5e44a55eb6c4f8e9bf0f26cb37a46"
+      }
+    ]
+  },
+  {
+    "checkpoint": "B-before-ui-move",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 4,
+        "phase": "playing",
+        "hand": 1,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-6",
+          "6-6"
+        ],
+        "counts": [
+          6,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "40f26b767bf1d9a6fa8bb3efb3ed8b09ef120d143d61b91f0fa1981bfc4305ff",
+        "stateSha256": "0dec7dc44205199b813766f108f2494910a5e44a55eb6c4f8e9bf0f26cb37a46"
+      }
+    ]
+  },
+  {
+    "checkpoint": "B-after-normal-ui-play",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 13,
+        "phase": "playing",
+        "hand": 1,
+        "host": 0,
+        "turn": 0,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "1-5",
+          "1-3",
+          "0-3",
+          "0-2",
+          "2-2",
+          "2-5",
+          "4-5",
+          "0-4",
+          "0-6",
+          "6-6",
+          "5-6",
+          "5-5",
+          "3-5",
+          "3-3",
+          "3-6",
+          "2-6",
+          "2-4",
+          "4-6",
+          "1-6",
+          "1-4"
+        ],
+        "counts": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "7ea901e0e3da31b77eb2ac5d6e80c04fd2e5b82b59880ac56ab04706aabd29a8",
+        "stateSha256": "d1345c9cb1061215bd9f92ec892049100519dbc6d2fd3007318de4b52ffd4488"
+      }
+    ]
+  },
+  {
+    "checkpoint": "B-second-hand-legacy-pins",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 15,
+        "phase": "playing",
+        "hand": 2,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-4"
+        ],
+        "counts": [
+          7,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          5
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "97ed17fee9b1ef017bc2547bc2f1b985a50b8d4f3f7eb3bb89708f948cf7a391",
+        "stateSha256": "42c83357d13f3b5857834a233cdd2d223f53a82f055c4b7d929c3c8ec83891d5"
+      }
+    ]
+  },
+  {
+    "checkpoint": "B-created-v2-before-incompatible-server",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 16,
+        "phase": "closed",
+        "hand": 2,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-4"
+        ],
+        "counts": [
+          7,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          5
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "97ed17fee9b1ef017bc2547bc2f1b985a50b8d4f3f7eb3bb89708f948cf7a391",
+        "stateSha256": "4df053e1b12140e4d2c56461c6b90fa0b8d1099fa7dbb22adf16564d4bb8ca47"
+      },
+      {
+        "code": "1IQLZ0P",
+        "revision": 3,
+        "phase": "playing",
+        "hand": 1,
+        "host": 0,
+        "turn": 0,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "identities": [
+          {
+            "name": "El Showman",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "ef3907cf3d03508b7716c0abfc70a728ecaf828cf8d8f7335ee6fc3969d71e12"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "e716cb12eaa4d6974bc5b8d2c457f811bce9efc0ea2d0dcfe2e0069183faec53"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "04769e7b5245b2b3d0610118cc00deaf940ba446bc64e93ce67e08e244e7f422"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "bc297bef8314d649b2666e5ab7a45e336eccd4e16713c52ac6f564c44bc3a3c8"
+          }
+        ],
+        "handsSha256": "d37d066a6bb7fceed33e74dd293fe168196b4a70704b1ec4a7ce58bf12957014",
+        "stateSha256": "d122f7b36d5a5d29f854b694224867c373b6f45175fce003b5cf5798665104b3"
+      }
+    ]
+  },
+  {
+    "checkpoint": "incompatible-A-normal-UI-blocked",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 16,
+        "phase": "closed",
+        "hand": 2,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-4"
+        ],
+        "counts": [
+          7,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          5
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "97ed17fee9b1ef017bc2547bc2f1b985a50b8d4f3f7eb3bb89708f948cf7a391",
+        "stateSha256": "4df053e1b12140e4d2c56461c6b90fa0b8d1099fa7dbb22adf16564d4bb8ca47"
+      },
+      {
+        "code": "1IQLZ0P",
+        "revision": 3,
+        "phase": "playing",
+        "hand": 1,
+        "host": 0,
+        "turn": 0,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "identities": [
+          {
+            "name": "El Showman",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "ef3907cf3d03508b7716c0abfc70a728ecaf828cf8d8f7335ee6fc3969d71e12"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "e716cb12eaa4d6974bc5b8d2c457f811bce9efc0ea2d0dcfe2e0069183faec53"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "04769e7b5245b2b3d0610118cc00deaf940ba446bc64e93ce67e08e244e7f422"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "bc297bef8314d649b2666e5ab7a45e336eccd4e16713c52ac6f564c44bc3a3c8"
+          }
+        ],
+        "handsSha256": "d37d066a6bb7fceed33e74dd293fe168196b4a70704b1ec4a7ce58bf12957014",
+        "stateSha256": "d122f7b36d5a5d29f854b694224867c373b6f45175fce003b5cf5798665104b3"
+      }
+    ]
+  },
+  {
+    "checkpoint": "C-normal-UI-auto-recovered-before-play",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 16,
+        "phase": "closed",
+        "hand": 2,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-4"
+        ],
+        "counts": [
+          7,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          5
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "97ed17fee9b1ef017bc2547bc2f1b985a50b8d4f3f7eb3bb89708f948cf7a391",
+        "stateSha256": "4df053e1b12140e4d2c56461c6b90fa0b8d1099fa7dbb22adf16564d4bb8ca47"
+      },
+      {
+        "code": "1IQLZ0P",
+        "revision": 3,
+        "phase": "playing",
+        "hand": 1,
+        "host": 0,
+        "turn": 0,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "identities": [
+          {
+            "name": "El Showman",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "ef3907cf3d03508b7716c0abfc70a728ecaf828cf8d8f7335ee6fc3969d71e12"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "e716cb12eaa4d6974bc5b8d2c457f811bce9efc0ea2d0dcfe2e0069183faec53"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "04769e7b5245b2b3d0610118cc00deaf940ba446bc64e93ce67e08e244e7f422"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "bc297bef8314d649b2666e5ab7a45e336eccd4e16713c52ac6f564c44bc3a3c8"
+          }
+        ],
+        "handsSha256": "d37d066a6bb7fceed33e74dd293fe168196b4a70704b1ec4a7ce58bf12957014",
+        "stateSha256": "d122f7b36d5a5d29f854b694224867c373b6f45175fce003b5cf5798665104b3"
+      }
+    ]
+  },
+  {
+    "checkpoint": "fixed-UI-incompatible-block-no-mutation",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 16,
+        "phase": "closed",
+        "hand": 2,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-4"
+        ],
+        "counts": [
+          7,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          5
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "97ed17fee9b1ef017bc2547bc2f1b985a50b8d4f3f7eb3bb89708f948cf7a391",
+        "stateSha256": "4df053e1b12140e4d2c56461c6b90fa0b8d1099fa7dbb22adf16564d4bb8ca47"
+      },
+      {
+        "code": "1IQLZ0P",
+        "revision": 3,
+        "phase": "playing",
+        "hand": 1,
+        "host": 0,
+        "turn": 0,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "6-6"
+        ],
+        "counts": [
+          7,
+          6,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "identities": [
+          {
+            "name": "El Showman",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "ef3907cf3d03508b7716c0abfc70a728ecaf828cf8d8f7335ee6fc3969d71e12"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "e716cb12eaa4d6974bc5b8d2c457f811bce9efc0ea2d0dcfe2e0069183faec53"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "04769e7b5245b2b3d0610118cc00deaf940ba446bc64e93ce67e08e244e7f422"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "bc297bef8314d649b2666e5ab7a45e336eccd4e16713c52ac6f564c44bc3a3c8"
+          }
+        ],
+        "handsSha256": "d37d066a6bb7fceed33e74dd293fe168196b4a70704b1ec4a7ce58bf12957014",
+        "stateSha256": "d122f7b36d5a5d29f854b694224867c373b6f45175fce003b5cf5798665104b3"
+      }
+    ]
+  },
+  {
+    "checkpoint": "C-recovered-and-first-normal-ui-play",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 16,
+        "phase": "closed",
+        "hand": 2,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-4"
+        ],
+        "counts": [
+          7,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          5
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "97ed17fee9b1ef017bc2547bc2f1b985a50b8d4f3f7eb3bb89708f948cf7a391",
+        "stateSha256": "4df053e1b12140e4d2c56461c6b90fa0b8d1099fa7dbb22adf16564d4bb8ca47"
+      },
+      {
+        "code": "1IQLZ0P",
+        "revision": 4,
+        "phase": "playing",
+        "hand": 1,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "2-6",
+          "6-6",
+          "3-6",
+          "3-5"
+        ],
+        "counts": [
+          6,
+          6,
+          7,
+          5
+        ],
+        "scores": [
+          0,
+          0
+        ],
+        "identities": [
+          {
+            "name": "El Showman",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "ef3907cf3d03508b7716c0abfc70a728ecaf828cf8d8f7335ee6fc3969d71e12"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "e716cb12eaa4d6974bc5b8d2c457f811bce9efc0ea2d0dcfe2e0069183faec53"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "04769e7b5245b2b3d0610118cc00deaf940ba446bc64e93ce67e08e244e7f422"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "bc297bef8314d649b2666e5ab7a45e336eccd4e16713c52ac6f564c44bc3a3c8"
+          }
+        ],
+        "handsSha256": "add967bcc4fbb6462cee02db665c7ee61688fb3683da21e601138ccd90564b25",
+        "stateSha256": "a2d2d96059b1a527336096c5c117e8ed80bade22130d96242bbbb54bb7681a40"
+      }
+    ]
+  },
+  {
+    "checkpoint": "C-second-hand-v2-pins-retained",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 16,
+        "phase": "closed",
+        "hand": 2,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-4"
+        ],
+        "counts": [
+          7,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          5
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "97ed17fee9b1ef017bc2547bc2f1b985a50b8d4f3f7eb3bb89708f948cf7a391",
+        "stateSha256": "4df053e1b12140e4d2c56461c6b90fa0b8d1099fa7dbb22adf16564d4bb8ca47"
+      },
+      {
+        "code": "1IQLZ0P",
+        "revision": 17,
+        "phase": "playing",
+        "hand": 2,
+        "host": 0,
+        "turn": 0,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [],
+        "counts": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "scores": [
+          4,
+          0
+        ],
+        "identities": [
+          {
+            "name": "El Showman",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "ef3907cf3d03508b7716c0abfc70a728ecaf828cf8d8f7335ee6fc3969d71e12"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "e716cb12eaa4d6974bc5b8d2c457f811bce9efc0ea2d0dcfe2e0069183faec53"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "04769e7b5245b2b3d0610118cc00deaf940ba446bc64e93ce67e08e244e7f422"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "bc297bef8314d649b2666e5ab7a45e336eccd4e16713c52ac6f564c44bc3a3c8"
+          }
+        ],
+        "handsSha256": "bbbe3decffb0dacb04a4da03cc192a0afbf05e10eb4112202bdc754d2624d467",
+        "stateSha256": "2220851f7c53bfbd1b6c893320c264830133b3080bce7885eb6142b8ab605312"
+      }
+    ]
+  },
+  {
+    "checkpoint": "normal-UI-cleanup-both-rooms-closed",
+    "integrity": "ok",
+    "foreignKeyViolations": [],
+    "rooms": [
+      {
+        "code": "0DHWVJE",
+        "revision": 16,
+        "phase": "closed",
+        "hand": 2,
+        "host": 0,
+        "turn": 2,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 1
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [
+          "0-4"
+        ],
+        "counts": [
+          7,
+          7,
+          7,
+          6
+        ],
+        "scores": [
+          0,
+          5
+        ],
+        "identities": [
+          {
+            "name": "QA Anfitrion",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "c057843e6962a91f4a7139ad8968287a0535e16d1bede54c44011af082a6d4db"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "057fb3719c248a54fd0c1db96010df7944d52a370ed6a91a75423261ff92009b"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "cb53b6168c29802763e6f9f83ac7b8646727b0ddea69901571429e0958df088e"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "759847bc4418b3b0fbd6ee34e19d90d7906c3daa953445cf3d20ca5e55483d89"
+          }
+        ],
+        "handsSha256": "97ed17fee9b1ef017bc2547bc2f1b985a50b8d4f3f7eb3bb89708f948cf7a391",
+        "stateSha256": "4df053e1b12140e4d2c56461c6b90fa0b8d1099fa7dbb22adf16564d4bb8ca47"
+      },
+      {
+        "code": "1IQLZ0P",
+        "revision": 18,
+        "phase": "closed",
+        "hand": 2,
+        "host": 0,
+        "turn": 0,
+        "pins": [
+          {
+            "id": "showman",
+            "revision": 2
+          },
+          {
+            "id": "jefa",
+            "revision": 1
+          },
+          {
+            "id": "vocero",
+            "revision": 1
+          },
+          {
+            "id": "mandamas",
+            "revision": 1
+          }
+        ],
+        "board": [],
+        "counts": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "scores": [
+          4,
+          0
+        ],
+        "identities": [
+          {
+            "name": "El Showman",
+            "bot": false,
+            "character": 0,
+            "tokenSha256": "ef3907cf3d03508b7716c0abfc70a728ecaf828cf8d8f7335ee6fc3969d71e12"
+          },
+          {
+            "name": "La Jefa",
+            "bot": true,
+            "character": 1,
+            "tokenSha256": "e716cb12eaa4d6974bc5b8d2c457f811bce9efc0ea2d0dcfe2e0069183faec53"
+          },
+          {
+            "name": "QA Pareja",
+            "bot": false,
+            "character": 2,
+            "tokenSha256": "04769e7b5245b2b3d0610118cc00deaf940ba446bc64e93ce67e08e244e7f422"
+          },
+          {
+            "name": "El Mandam\u00e1s",
+            "bot": true,
+            "character": 3,
+            "tokenSha256": "bc297bef8314d649b2666e5ab7a45e336eccd4e16713c52ac6f564c44bc3a3c8"
+          }
+        ],
+        "handsSha256": "bbbe3decffb0dacb04a4da03cc192a0afbf05e10eb4112202bdc754d2624d467",
+        "stateSha256": "5e14f05e26eebc7e27ac3065792cad0c9ab7fe650036006b69cf2a965d975e17"
+      }
+    ]
+  }
+]

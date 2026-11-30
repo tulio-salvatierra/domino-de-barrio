@@ -1,0 +1,38 @@
+{
+  "localOnly": true,
+  "results": [
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/courtyard.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/characters-v2.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/favicon.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "path": "/admin",
+      "status": 503,
+      "type": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/api/admin/stats",
+      "status": 503,
+      "type": "text/plain; charset=utf-8"
+    }
+  ],
+  "d1CreateAndClosePassed": true,
+  "publicDeployment": false,
+  "accountAuthenticated": false
+}

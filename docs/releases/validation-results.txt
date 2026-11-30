@@ -1,0 +1,144 @@
+✔ table tiles and all pips render without a canvas or drawing effect (36.884551ms)
+✔ asset inspection accepts static PNG and the real existing WebP atlas (1.968482ms)
+✔ asset import rejects type/extension spoofing, SVG, truncated and trailing data (0.512319ms)
+✔ image dimensions, animation flags and resource limits are enforced before decode (0.541492ms)
+✔ local library limits and duplicate content handling are deterministic (1.641071ms)
+✔ browser import canonicalizes, hashes, preserves dimensions and closes bitmap (7.871347ms)
+✔ decode mismatch and conversion failure reject without returning an asset (1.145923ms)
+✔ stored blob validation rejects metadata and byte tampering (0.465899ms)
+✔ local artwork uses existing SVG portrait layout without relaxing published schema (6.841381ms)
+✔ artwork feature has no server uploads, room mutations or catalog publication (0.486199ms)
+✔ IndexedDB adapter surfaces unsupported-browser storage instead of reporting success (25.229721ms)
+✔ crop drag geometry, reverse selection, movement and coordinate scaling stay in bounds (2.763696ms)
+✔ output aspect lock preserves ratio within pixel rounding and rejects excessive allocation (0.389944ms)
+✔ preparation validation rejects invalid crop, dimensions, owner asset references and silent padding (3.839669ms)
+✔ explicit padding uses centered aspect-preserving contain layout; opaque default fills canvas (0.249354ms)
+✔ preparation metadata round-trips separately from source bytes (0.350686ms)
+✔ alpha inspection distinguishes fully opaque, fully transparent and partial-alpha perimeter pixels (0.290195ms)
+✔ drawing preserves source alpha, crop pixels, nearest scaling and explicit transparent padding (17.697384ms)
+✔ export pipeline emits requested PNG geometry and leaves source hash/bytes untouched (6.747745ms)
+✔ export rejects invalid dimensions before decode and surfaces taint/null/encoding failures (8.645727ms)
+✔ existing IndexedDB adapter saves and reloads preparation metadata without replacing source bytes (63.934324ms)
+✔ studio drafts copy originals without mutating published definitions; duplicates get new identities (17.390654ms)
+✔ draft library persists and reloads only for its owner, preserving dialogue order (7.611246ms)
+✔ validated JSON export/import round-trips draft metadata and ordered definition fields (2.373971ms)
+✔ invalid imports cannot replace an existing draft or saved library (4.48046ms)
+✔ storage reports corrupt, oversized and unavailable data instead of silently replacing it (1.25333ms)
+✔ custom crop preview uses shared renderer without touching runtime catalog (29.817212ms)
+✔ studio preview has no game, room, fetch or multiplayer state dependencies (0.549605ms)
+✔ actual server page gates studio props with verified-owner predicate (1.122974ms)
+✔ configured speech preview uses edited voice without mutating runtime voices (12.861811ms)
+✔ four immutable legacy mappings and every original ordered dialogue line (2.762403ms)
+✔ portrait crop and SSR presentation parity for all moods and actions (33.823497ms)
+✔ legacy fallbacks remain consumer-specific (0.855984ms)
+✔ schema rejects invalid versions, assets, geometry, presets, speech, text and drafts (9.50738ms)
+✔ browser speech keeps voice preference, cancellation, parameters and disabled fallback (12.111445ms)
+✔ practice rotation and its actual UI assignment remain the original numeric roster (0.726169ms)
+✔ 28 unique tiles, seven each, mandatory first double-six and clockwise turns (2.914642ms)
+✔ placement, orientation and mandatory passing (0.68013ms)
+✔ left-only tile is legal, oriented correctly and prevents passing (10.635571ms)
+✔ tile matching both ends exposes two choices and consumes one tile (0.524727ms)
+✔ finishing slam gives 6 total aura and only opponent dots (0.289885ms)
+✔ earlier slam then ordinary finish gives 4, not 6 aura (0.361502ms)
+✔ blocked team totals, losing dots, opening seat and winning aura (14.559829ms)
+✔ tied tranca awards zero, preserves opener, next deal has free opening (1.808292ms)
+✔ tied winning partners open clockwise after old opener (0.696425ms)
+✔ 100 or more ends match and private projection hides hands/tokens (0.719149ms)
+✔ 200 complete matches preserve tiles and chain, finish without hanging (242.217946ms)
+✔ four human room, seat selection, readiness, hidden hands, stale moves and reconnect (161.787536ms)
+✔ repeated slams escalate without awarding duplicate aura or a finisher bonus (0.495183ms)
+✔ duo room reserves opposite partner, fixes bot opponents, and reconnects safely (2.847481ms)
+✔ four-person role invitations fill correct teams and reject duplicate partners (3.211737ms)
+✔ Chicago dates and persisted lifecycle counters survive rematches without leaking to players (0.517066ms)
+✔ private dashboard rejects guests and other accounts, including room players (0.75365ms)
+✔ dashboard excludes stale connections and bots, counts daily completions and exposes no hands or tokens (1.414151ms)
+✔ table notifications follow shared snapshots without repeats on identical or stale polls (0.511027ms)
+✔ only host can close a table; closure is shared, stops play and rejects new joins (3.332058ms)
+✔ CB-002 legacy JSON rooms preserve missing fields, seat movement, rejoin and privacy (1.741923ms)
+✔ CB-002 explicit character survives seat movement and authenticated rejoin (1.285848ms)
+✔ server bots progress without host requests, absent host turn recovers and credentials stay valid (2.262113ms)
+✔ non-host can continue hand and rematch while independent tables remain unchanged (2.109734ms)
+✔ lobby host transfers only after absence; active host is preserved (1.266059ms)
+✔ room API enforces both ends and rejects passing with a left-only tile (1.172739ms)
+✔ tile positions are stable as the chain grows (3.602063ms)
+✔ horizontal doubles are crosswise and main tiles have small angle variation (0.232679ms)
+✔ 2000 full tile chains fit on the canvas without non-adjacent overlap (904.373579ms)
+✔ bundled 13 research originals validate as four unapproved overlays (6.19428ms)
+✔ research rejects unknown files and conflicting identity without partial adoption (12.165506ms)
+✔ selective adoption appends only supported selected phrases and preserves identity and original order (5.356344ms)
+✔ sprite grid bounds, geometry, durations and animation count are enforced (0.987161ms)
+✔ portable draft roundtrip rebinds ownership and identity, rejects corrupted metadata and oversized input (14.49476ms)
+✔ ZIP importer accepts the exact research package schema and validates all four identities (82.665087ms)
+✔ ZIP importer rejects traversal, duplicate paths, tampering and oversized allocation (3.724026ms)
+✔ seat credentials survive durable storage and migrate from original tab storage (1.732378ms)
+✔ blocked durable storage falls back safely; fully blocked storage reports recovery limitation (0.457536ms)
+ℹ tests 74
+ℹ suites 0
+ℹ pass 74
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1379.764726
+
+TYPECHECK
+tsc --noEmit: passed (exit 0)
+
+BUILD
+$ node scripts/run-framework.mjs build
+
+  vinext build  (Vite 8.0.13)
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mProxy environment variables detected. We'll use your proxy for fetch requests.[0m
+
+
+[1/5] analyze client references...
+[2K
+transforming...✓ 255 modules transformed.
+rendering chunks...
+✓ built in 761ms
+[2/5] analyze server references...
+[2K
+transforming...✓ 124 modules transformed.
+rendering chunks...
+✓ built in 164ms
+[3/5] build rsc environment...
+[2K
+transforming...✓ 252 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 629ms
+[4/5] build client environment...
+[2K
+transforming...✓ 170 modules transformed.
+rendering chunks...
+computing gzip size...
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 622ms
+[5/5] build ssr environment...
+[2K
+transforming...✓ 130 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 406ms
+[0m
+  Route (app)
+  ┌ ? /                 
+  ├ ƒ /admin            
+  ├ λ /api/admin/stats  
+  ├ λ /api/rooms        
+  ├ λ /api/rooms/:code  
+  └ ƒ /character-builder
+
+  λ API  ƒ Dynamic  ? Unknown
+
+  ? Some routes could not be classified. vinext currently uses static analysis
+    and cannot detect dynamic API usage (headers(), cookies(), etc.) at build time.
+    Automatic classification will be improved in a future release.
+
+  Build complete. Run `vinext start` to start the production server.
+

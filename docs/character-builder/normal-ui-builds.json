@@ -1,0 +1,18 @@
+{
+  "baselineCommit": "33fe539607d11671e72702ff66c10fb9ad424448",
+  "candidateCharacter": "synthetic Showman revision 2",
+  "builds": {
+    "A-original": {
+      "artifactTreeSha256": "bf0dc183f98e27751b5755d6f4628ddec5a5c859d0b9df90fb8f59880123685e",
+      "includesUiFix": false
+    },
+    "B-activated": {
+      "artifactTreeSha256": "b54ce15e8ce1d4be330c0cd6a950cbf35242678bce6cb2f777c8b8e1dd2b0714",
+      "includesUiFix": false
+    },
+    "C-rollback": {
+      "artifactTreeSha256": "04454e8b19ba9c8e595feb8feea67d80c699e1ff675fa1671ca06b41631a02d8",
+      "includesUiFix": true
+    }
+  }
+}
