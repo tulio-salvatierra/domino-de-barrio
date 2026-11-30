@@ -140,3 +140,9 @@
 .in-game .table-scene .player-portrait{width:28px;height:38px;font-size:14px}.in-game .hand-panel>.seat .player-portrait{width:24px;height:24px;font-size:12px}.in-game .hand-panel>.seat{max-width:35%}
 .character-picker .player-portrait{width:52px;height:64px}.welcome-cast .player-portrait{width:56px;height:70px}.lobby-seat .player-portrait{width:48px;height:62px}
 @media(max-width:600px){.in-game .table-scene .player-portrait{width:18px;height:30px;font-size:12px}.in-game .hand-panel>.seat .player-portrait{display:none}}
+
+/* Results stay above the board; the next deal never falls below the screen. */
+.in-game .result{position:absolute;z-index:40;left:50%;top:50%;transform:translate(-50%,-50%);width:min(620px,calc(100% - 24px));max-height:calc(100dvh - 110px);margin:0;padding:18px;box-shadow:0 0 0 100vmax #10251bbf;animation:none;overflow:auto}
+.in-game .result h2{font-size:24px;margin:8px 0}.in-game .result p{font-size:14px;line-height:1.5}.in-game .result .result-emblem{font-size:28px;margin-bottom:6px}.in-game .points-award{font-size:24px;margin:10px 0}
+.revealed-hands{margin:12px 0;font-size:12px}.revealed-hands summary{cursor:pointer;min-height:36px;padding:8px}.in-game .reveal{max-height:28dvh;overflow:auto;gap:6px;margin:8px 0}.in-game .reveal>div{padding:6px}.in-game .result>.primary{position:sticky;bottom:0;min-height:44px;max-width:100%;font-size:12px}
+.in-game .result-confetti{pointer-events:none}
