@@ -135,3 +135,8 @@
  .in-game .table-scene{grid-template-rows:64px minmax(0,1fr);gap:4px}.in-game .table-scene>.seat{gap:3px;padding:3px;justify-content:flex-start}.in-game .seat strong{font-size:10px}.in-game .seat small,.in-game .seat .aura{font-size:9px}.in-game .table-scene .rendered-character{width:18px;height:28px}
  .in-game .hand-rack{gap:1px;padding:6px 3px 3px}.in-game .hand-rack .tile-button{flex-basis:44px}.in-game .hand-panel{padding:5px;min-height:150px}.in-game .turn-label{font-size:12px}.in-game .hand-panel>.seat strong{font-size:10px}
 }
+
+.player-portrait{display:inline-grid;place-items:center;flex-shrink:0;width:44px;height:52px;border:2px dashed #a89970;border-radius:8px;background:#18372a;color:#c5b57e;font-size:18px}
+.in-game .table-scene .player-portrait{width:28px;height:38px;font-size:14px}.in-game .hand-panel>.seat .player-portrait{width:24px;height:24px;font-size:12px}.in-game .hand-panel>.seat{max-width:35%}
+.character-picker .player-portrait{width:52px;height:64px}.welcome-cast .player-portrait{width:56px;height:70px}.lobby-seat .player-portrait{width:48px;height:62px}
+@media(max-width:600px){.in-game .table-scene .player-portrait{width:18px;height:30px;font-size:12px}.in-game .hand-panel>.seat .player-portrait{display:none}}

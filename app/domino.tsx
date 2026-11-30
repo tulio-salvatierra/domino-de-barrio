@@ -9,7 +9,8 @@ import {roomJSON,LatestRoomRead,RoomRequestTimeout,RoomRequestCancelled,ROOM_ACT
 import {readSeatSession,saveSeatSession,clearSeatSession} from '../lib/session';
 import TableToasts,{type Toast} from './table-toasts';
 import {tableNotices,tableStatus,type TableNotice} from '../lib/table-notifications';
-import Character, {type Mood} from './character';
+import type {Mood} from './character';
+import Character from './player-portrait';
 import Neighborhood, {type NeighborhoodEvent} from './neighborhood';
 import {assertClientRevisions,CharacterCompatibilityError} from '../lib/characters/compatibility';
 import {PERSONALITIES,personality} from '../lib/personalities';
