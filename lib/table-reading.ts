@@ -14,6 +14,13 @@ function handEvents(g: PublicTable): GameEvent[] {
   return (g.events ?? [g.event]).filter(e => e.hand === g.hand);
 }
 
+/** Tiles beside the opening one before the chain turns, from the shape of the table. */
+export function chainReach(width: number, height: number) {
+  if (!width || !height) return 4;
+  const ratio = width / height;
+  return ratio < 1.3 ? 2 : ratio < 2 ? 3 : 4;
+}
+
 /** Which seat played each tile of the current hand. */
 export function tileOwners(g: PublicTable): Record<string, number> {
   return Object.fromEntries(handEvents(g).flatMap(e => e.tileId ? [[e.tileId, e.seat]] : []));

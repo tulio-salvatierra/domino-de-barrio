@@ -115,16 +115,3 @@
 .victory-line cite{display:block;margin-top:4px;font-size:10px;font-style:normal;font-weight:400}
 @media(prefers-reduced-motion:reduce){.last-tile{animation:none}}
 .seat-1 .pass-marks,.seat-3 .pass-marks{margin-bottom:14px}
-/* On phones the seat cards scroll away during your turn, so the key sits next to your tiles. */
-.table-legend{display:none}
-@media(max-width:700px){
- .in-game .seat .pass-marks{display:none}
- .table-legend{display:grid;gap:4px;list-style:none;grid-column:1/-1;margin:10px 0 0;padding:6px 8px;background:#1e372bf2;border:2px solid #bca16c}
- .in-game .table-legend+.table-expand{margin-top:6px}
- .table-legend b{white-space:nowrap}
- .table-legend .pass-marks{flex-wrap:nowrap;gap:2px}
- .table-legend li{display:flex;align-items:center;gap:6px;min-height:20px;font-size:11px;color:#f0e1b8}
- .table-legend li:before{content:'';flex:none;width:14px;height:14px;background:var(--seat-color);border:1px solid #f6e8bd}
- .table-legend .pass-marks{margin-left:auto}
-}
-@media(max-width:700px) and (min-width:380px){.table-legend{grid-template-columns:1fr 1fr;column-gap:14px}}

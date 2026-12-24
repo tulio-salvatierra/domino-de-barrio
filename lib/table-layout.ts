@@ -4,8 +4,10 @@ export type PlacedTile = {id: string; x: number; y: number; angle: number; doubl
 /** Two independent fixed-slot arms, anchored at the opening tile.
  * Neither a left-end nor a right-end placement can relocate older tiles.
  * Reserve stable paths for the full 28-tile envelope.
+ * `reach` is how many tiles fit beside the opening one before the arm turns:
+ * a narrow table uses a smaller reach, so its tiles stay larger.
  */
-export function tableLayout(tiles: Tile[], hand: number, anchorId = tiles[0]?.id): PlacedTile[] {
+export function tableLayout(tiles: Tile[], hand: number, anchorId = tiles[0]?.id, reach = 4): PlacedTile[] {
   if (!tiles.length) return [];
   const anchor = Math.max(0, tiles.findIndex(t => t.id === anchorId));
   const placed = new Map<string, PlacedTile>();
@@ -20,14 +22,14 @@ export function tableLayout(tiles: Tile[], hand: number, anchorId = tiles[0]?.id
   function arm(list: Tile[], left: boolean) {
     let row = 0, column = 0;
     for (const t of list) {
-      const count = row === 0 ? 4 : 9, sign = row % 2 === 0 ? 1 : -1;
+      const count = row === 0 ? reach : reach * 2 + 1, sign = row % 2 === 0 ? 1 : -1;
       const y = 240 + row * 64;
       let x: number, py: number, direction: number;
       if (column === count) {
-        x = sign === 1 ? 648 : 72; py = y + 32; direction = Math.PI / 2;
+        x = 360 + sign * 64 * (reach + .5); py = y + 32; direction = Math.PI / 2;
         row++; column = 0;
       } else {
-        x = row === 0 ? 424 + column * 64 : sign === 1 ? 104 + column * 64 : 616 - column * 64;
+        x = row === 0 ? 424 + column * 64 : 360 + sign * 64 * (column - reach);
         py = y; direction = sign === 1 ? 0 : Math.PI; column++;
       }
       // A 180-degree spatial rotation and reversed traversal cancel for a→b.

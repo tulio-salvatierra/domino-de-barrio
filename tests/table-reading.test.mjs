@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {moduleURL} from './load-ts.mjs';
 const {createGame,advanceAutomatic,deal,view}=await import(moduleURL('../lib/game.ts'));
 const {TurnPresentation}=await import(moduleURL('../lib/turn-presentation.ts'));
-const {tileOwners,lastPlay,missingNumbers,playWeight,eventText,victoryLine,seatColor}=await import(moduleURL('../lib/table-reading.ts'));
+const {tileOwners,lastPlay,missingNumbers,playWeight,eventText,victoryLine,seatColor,chainReach}=await import(moduleURL('../lib/table-reading.ts'));
 const rng=seed=>()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296;};
 function table(seed){const g=createGame('Host','t');g.players=[0,1,2,3].map(i=>({name:'P'+i,token:'t'+i,ready:true,bot:true,character:i}));deal(g,true,rng(seed));return g;}
 
@@ -28,3 +28,4 @@ test('across full bot hands: owners, last tile and pass numbers agree with the r
 test('a new hand clears colors and pass marks',()=>{const g=table(3);advanceAutomatic(g);deal(g,false,rng(9));const v=view(g,0);assert.deepEqual(tileOwners(v),{});assert.equal(lastPlay(v),null);assert.deepEqual(missingNumbers(v),[[],[],[],[]]);});
 test('normal plays state the tile; big plays and passes keep their line',()=>{const g=table(5);advanceAutomatic(g);const v=view(g,0);for(const e of v.events){const text=eventText(v,e);assert.equal(text,e.tileId&&!playWeight(v,e)?`Jugó ${e.tileId}.`:e.text);}});
 test('every seat has its own color and the viewer always sees the same one',()=>{for(let me=0;me<4;me++){assert.equal(new Set([0,1,2,3].map(s=>seatColor(s,me))).size,4);assert.equal(seatColor(me,me),seatColor(0,0));}});
+test('the chain turns sooner on tall tables and keeps the wide layout before measuring',()=>{assert.equal(chainReach(0,0),4);assert.equal(chainReach(354,300),2);assert.equal(chainReach(640,400),3);assert.equal(chainReach(900,300),4);});
