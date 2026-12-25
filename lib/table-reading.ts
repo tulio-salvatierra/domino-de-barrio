@@ -18,7 +18,7 @@ function handEvents(g: PublicTable): GameEvent[] {
 export function chainReach(width: number, height: number) {
   if (!width || !height) return 4;
   const ratio = width / height;
-  return ratio < 1.3 ? 2 : ratio < 2 ? 3 : 4;
+  return ratio < 1.5 ? 2 : ratio < 2.2 ? 3 : 4;
 }
 
 /** Which seat played each tile of the current hand. */
