@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "./fit-table.css";
+import "./story.css";
 
 export const metadata: Metadata = {
   title: "Dominó de Barrio",
