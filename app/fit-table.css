@@ -1,0 +1,203 @@
+/* One-screen match for phones, foldables and tablets (up to 1000px wide).
+ * Sizes follow the space available, never a device name. Shapes covered, in CSS px
+ * from WebKit's Safari 27.1 notes for iPhone Duo:
+ *   closed 382x580 / 594x368, open 669x867 / 951x585, two windows 385x571.
+ * Everything is CSS, so folding or rotating mid-match never remounts the game. */
+.fit-menu,.drink{display:none}
+
+@media(max-width:1000px){
+ .world.in-game.fit-table{
+  --tile:clamp(34px,calc((100vw - 68px)/7),66px);
+  height:100vh;height:100dvh;min-height:0;display:flex;flex-direction:column;overflow:hidden;
+
+  &>.topbar,&>.salsa-radio,&>footer,& .action-history,& .table-status,& .share,
+  & .turn-order,& .match-bar>div:first-child,& .table-cup,& .table-caption,& .rack.opponent,
+  & .seat .seat-mini-rack,& .seat .seat-bubble,& .hand-panel>.micro,& .rack-hint,
+  & .turn-label small,& .seat>div>small{display:none}
+
+  & .game-shell{flex:1;min-height:0;width:100%;max-width:none;margin:0;padding:6px;position:relative;
+   display:grid;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto minmax(0,1fr) auto;
+   grid-template-areas:"turn turn bar" "left mate right" "table table table" "hand hand hand"}
+  & .table-scene{display:contents}
+
+  & .turn-guide{grid-area:turn;position:static;margin:0;padding:4px 10px;border-width:2px;border-radius:0;box-shadow:none;display:grid;align-content:center;min-width:0}
+  & .turn-guide>strong{font-size:14px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  & .turn-guide>span{font-size:10px;line-height:1.3;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  & .match-bar{grid-area:bar;margin:0;padding:0 0 0 5px;gap:3px;border-width:2px;box-shadow:none;flex-wrap:nowrap;justify-content:space-between;min-height:44px}
+  & .match-bar>.score{order:0;width:auto;margin:0;padding:0;gap:6px;flex-wrap:nowrap}
+  & .score span{display:grid;gap:0;justify-items:center;font-size:7px;letter-spacing:0}
+  & .score b{font-size:17px;line-height:1.1}
+  & .score i{display:none}
+  & .score small{display:none}
+  & .fit-menu{display:block;flex:none;width:38px;min-height:44px;align-self:stretch;padding:0;font-size:18px;border:0;box-shadow:none;background:#b89b61}
+
+  & .seat{position:relative;inset:auto;transform:none;width:auto;min-width:0;min-height:0;margin:0;padding:3px 5px;gap:5px;
+   display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;
+   background:#1e372bec;border:2px solid #bca16c;border-bottom:4px solid var(--seat-color);box-shadow:none;outline:0}
+  & .seat.active{border-color:#f6c95a;border-bottom-color:var(--seat-color);background:#4d431c}
+  & .seat-1{grid-area:left}
+  & .seat-2{grid-area:mate}
+  & .seat-3{grid-area:right}
+  & .seat .rendered-character{width:30px;height:46px;flex:none}
+  & .seat>div{display:grid;gap:2px;min-width:0}
+  & .seat>div>strong{border:0;padding:0;font-size:10px;line-height:1.15;overflow-wrap:anywhere}
+  & .seat .aura{font-size:8px;line-height:1.3}
+  & .seat .pass-marks{display:flex;position:absolute;right:3px;bottom:2px;margin:0;gap:1px;flex-direction:row;flex-wrap:nowrap}
+  & .seat:has(.pass-marks)>div:not(.seat-mini-rack){align-self:flex-start}
+  & .aura-word{display:none}
+  & .seat .pass-marks b{display:none}
+  & .seat .pass-marks i{font-size:10px;line-height:13px;min-width:11px;text-decoration:line-through}
+
+  & .table{grid-area:table;min-height:0;min-width:0;margin:0;padding:4px;border-width:6px;box-shadow:inset 0 0 0 2px #e2be74;display:flex;flex-direction:column}
+  & .table .chain{flex:1;min-height:0;height:0!important;max-height:none;margin:0}
+  & .speech,& .speech.loud{position:static;transform:none;align-self:stretch;flex:none;width:auto;max-width:none;min-height:42px;margin:2px 48px 0 0;padding:3px 9px;display:flex;align-items:center;text-align:left;border:0;border-left:5px solid var(--seat-color);background:#fff1c9;font-size:11px;line-height:1.3;white-space:normal}
+  & .speech small{display:inline;font-size:10px;margin:0 6px 0 0}
+  & .speech span{display:none}
+  & .empty-board{top:36%;left:0;font-size:14px}
+  & .table-expand{grid-area:table;display:block;align-self:end;justify-self:end;margin:7px;padding:0;width:44px;min-height:44px;z-index:5;font-size:0;box-shadow:none;background:#eeddb6cc;border-width:1px}
+  & .table-expand:after{content:'⤢';font-size:20px}
+
+  & .hand-panel{grid-area:hand;margin:0;padding:5px;border-width:2px;border-top:4px solid #2f9e5b;box-shadow:none;position:relative}
+  & .hand-panel>.seat,& .hand-panel>.turn-label{display:none}
+  & .hand-rack{margin:0 auto;padding:4px 5px 6px;gap:4px;border-width:2px 3px 3px;min-height:0;width:max-content;max-width:100%;overflow:visible;flex-wrap:wrap;box-shadow:none}
+  & .hand-rack .tile{width:var(--tile);height:calc(var(--tile)*1.88);padding:3px;border-width:2px;box-shadow:1px 3px #c9ae77}
+  & .hand-rack .pips{width:calc(var(--tile)*.72);height:calc(var(--tile)*.72);gap:calc(var(--tile)*.05);padding:0}
+  & .hand-rack .pips i{width:calc(var(--tile)*.15);height:calc(var(--tile)*.15);place-self:center}
+  & .hand-rack .divider{margin:2px 0}
+  & .play-controls{position:absolute;left:0;right:0;bottom:100%;z-index:6;margin:0;pointer-events:none}
+  & .move-buttons{display:flex;flex-wrap:nowrap;gap:8px;justify-content:center;margin:0;padding:0 0 8px}
+  & .move-buttons .primary{pointer-events:auto;min-width:0;max-width:180px;min-height:48px;flex:1 1 0;margin:0}
+  & .hand-rack .tile-button{width:auto;flex:none;min-width:0;min-height:0}
+
+  & .result{position:absolute;inset:6px;z-index:8;margin:0;padding:10px;overflow:auto;background:#1e372b;display:flex;flex-direction:column;overscroll-behavior:contain;align-items:center}
+  & .result>:first-child{margin-top:auto}
+  & .result>.primary{min-height:48px;margin:8px 0 auto;flex:none}
+  & .result-emblem,& .result>.eyebrow{display:none}
+  & .result h2{font-size:18px;margin:2px 0}
+  & .reveal{width:100%;margin:6px 0;gap:6px}
+  & .reveal>div{padding:6px}
+  & .reveal strong{margin-bottom:5px}
+  & .reveal small{display:none}
+  & .reveal>div>div{min-height:0;gap:4px}
+  & .reveal .tile{width:22px;height:42px;padding:2px;border-width:1px;box-shadow:none}
+  & .reveal .pips{width:16px;height:16px;gap:1px;padding:0}
+  & .reveal .pips i{width:3px;height:3px;place-self:center}
+  & .reveal .divider{margin:1px 0}
+  & .result p{margin:4px 0;font-size:11px}
+  & .points-award{margin:2px 0;font-size:18px}
+  & .victory-line{margin:4px auto}
+  & .victory-line .rendered-character{width:44px;height:66px}
+
+  /* Passing gags and notices stay over the seats, never over the tiles. */
+  & .neighborhood-stage{top:52px;height:62px;overflow:hidden}
+  & .neighbor-call{right:8px;top:4px;max-width:62%;padding:5px 9px;font-size:10px}
+  & .burglar-scene,& .blackout-scene{right:auto;left:8px;top:2px;width:auto;height:56px}
+  & .table-toasts{position:fixed;inset:auto 8px auto auto;top:56px;width:min(300px,75vw);margin:0}
+
+  /* Menu: sound, music, rules and recent plays open above the table and the page scrolls. */
+  &.menu-open{height:auto;display:block;overflow:visible;
+   &>.topbar{display:flex}
+   &>.salsa-radio{display:flex}
+   & .game-shell{height:100dvh;grid-template-rows:auto auto auto minmax(0,1fr) auto;grid-template-areas:"extra extra extra" "turn turn bar" "left mate right" "table table table" "hand hand hand"}
+   & .action-history{display:block;grid-area:extra;margin:0;max-height:240px;overflow:auto}
+   & .table-status{display:flex;grid-area:extra;align-self:end}
+  }
+ }
+}
+
+/* Very narrow phones: smaller portraits, so names and tile counts fit on one line each. */
+@media(max-width:350px){.world.in-game.fit-table{
+ & .game-shell>.table-scene .seat{padding:3px;gap:3px}
+ & .table-scene .seat .rendered-character{width:20px;height:32px}
+ & .table-scene .seat>div>strong{font-size:9px;white-space:nowrap}
+ & .table-scene .aura-score{display:none}
+}}
+
+/* Open, upright: same order as closed, with room for the characters and their drinks. */
+@media(min-width:600px) and (max-width:1000px) and (min-height:700px){
+ .world.in-game.fit-table{--tile:clamp(56px,calc((100vw - 90px)/7),80px);
+  & .game-shell{padding:10px;gap:10px}
+  & .turn-guide>strong{font-size:20px}
+  & .turn-guide>span{font-size:12px}
+  & .score b{font-size:24px}
+  & .score span{font-size:9px}
+  & .seat{padding:6px 8px;gap:8px}
+  & .seat .rendered-character{width:58px;height:88px}
+  & .seat .drink{display:block;width:26px;height:60px;align-self:flex-end;flex:none}
+  & .seat>div>strong{font-size:13px;overflow-wrap:break-word}
+  & .seat .aura{font-size:11px}
+  & .aura-word{display:inline}
+  & .seat .pass-marks{top:auto;bottom:4px;right:4px;flex-direction:row}
+  & .seat{align-items:flex-start}
+  & .seat .pass-marks i{font-size:14px;line-height:20px;min-width:20px}
+  & .speech,& .speech.loud{font-size:15px;padding:6px 14px}
+  & .speech small{font-size:12px}
+  & .hand-panel{padding:10px}
+  & .result{position:relative;inset:auto;grid-area:1/1/-1/-1;align-self:center;max-height:100%;margin:0 50px;padding:22px}
+  & .result h2{font-size:26px}
+  & .reveal .tile{width:34px;height:64px}
+  & .reveal .pips{width:25px;height:25px}
+  & .reveal .pips i{width:5px;height:5px}
+  & .neighborhood-stage{top:76px}
+  & .hand-rack{gap:6px}
+ }
+}
+
+/* Open, sideways: rivals beside the table; your tiles stay clear of the fold in the middle. */
+@media(min-width:701px) and (max-width:1000px) and (min-height:481px) and (max-height:699px),
+ (min-width:850px) and (max-width:1000px) and (min-height:700px) and (orientation:landscape){
+ .world.in-game.fit-table{--tile:clamp(44px,calc((50vw - 66px)/7),62px);
+  & .game-shell{padding:8px;gap:8px;grid-template-columns:126px minmax(0,1fr) minmax(0,1fr) 126px;grid-template-rows:auto minmax(0,1fr) auto;
+   grid-template-areas:"turn turn mate bar" "left table table right" "hand hand hand hand"}
+  & .game-shell{grid-template-areas:"turn turn mate mate" "left table table right" "hand hand hand hand"}
+  & .match-bar{grid-area:mate;justify-self:end;width:170px}
+  & .seat-2{margin-right:178px}
+  & .turn-guide>strong{font-size:19px}
+  & .turn-guide>span{font-size:11px}
+  & .score b{font-size:22px}
+  & .score span{font-size:8px}
+  & .seat{align-items:center}
+  & .seat .rendered-character{width:40px;height:58px}
+  & .seat .drink{display:block;width:20px;height:46px;flex:none}
+  & .seat>div>strong{font-size:12px}
+  & .seat .aura{font-size:9px}
+  & .seat-1,& .seat-3{flex-flow:row wrap;justify-content:center;align-content:center;text-align:center}
+  & .seat-1 .rendered-character,& .seat-3 .rendered-character{width:74px;height:min(150px,26dvh)}
+  & .seat-1 .drink,& .seat-3 .drink{width:30px;height:69px;align-self:flex-end}
+  & .seat-1>div,& .seat-3>div{flex-basis:100%}
+  & .seat .pass-marks{position:static;flex-direction:row;justify-content:center}
+  & .seat:has(.pass-marks)>div:not(.seat-mini-rack){align-self:center}
+  & .aura-word{display:inline}
+  & .seat .pass-marks i{font-size:13px;line-height:19px;min-width:19px}
+  & .seat-1 .pass-marks,& .seat-3 .pass-marks{flex-basis:100%}
+  & .speech,& .speech.loud{font-size:14px;padding:5px 12px}
+  & .hand-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;padding:6px 0}
+  & .hand-panel>.seat{display:flex;grid-area:1/1;border:0;background:none;justify-self:start;margin-left:8px}
+  & .hand-panel>.turn-label{display:block;grid-area:1/1;justify-self:end;max-width:45%;margin:0 16px 0 0;font-size:15px;text-align:right}
+  & .hand-rack{grid-area:1/2;margin:0 8px 0 14px;justify-self:start}
+  & .play-controls{left:50%}
+  & .result{position:relative;inset:auto;grid-area:1/1/-1/-1;align-self:center;max-height:100%;margin:0 100px;padding:18px}
+  & .reveal{grid-template-columns:repeat(4,1fr)}
+ }
+}
+
+/* Closed or a phone held sideways: very little height, so your tiles go beside the table. */
+@media(max-width:1000px) and (max-height:480px) and (orientation:landscape){
+ .world.in-game.fit-table{--tile:42px;
+  & .game-shell{grid-template-columns:repeat(3,minmax(0,1fr)) 214px;grid-template-rows:auto auto minmax(0,1fr);
+   grid-template-areas:"turn turn bar hand" "left mate right hand" "table table table hand"}
+  & .seat .rendered-character{width:24px;height:34px}
+  & .hand-panel{display:flex;flex-direction:column;justify-content:center;gap:8px}
+  & .play-controls{position:static}
+  & .hand-rack{padding:3px;gap:3px;border-width:2px}
+  & .hand-panel{padding:3px}
+  & .reveal{grid-template-columns:repeat(4,1fr)}
+  & .victory-line,& .result p{margin:0}
+  & .neighbor-call{right:228px;max-width:40%}
+  & .aura-score{display:none}
+  & .result h2{display:none}
+  & .move-buttons{padding:0;flex-direction:column}
+  & .move-buttons .primary{flex:none;padding:6px}
+  &.menu-open .game-shell{grid-template-rows:auto auto auto minmax(0,1fr);grid-template-areas:"extra extra extra extra" "turn turn bar hand" "left mate right hand" "table table table hand"}
+ }
+}

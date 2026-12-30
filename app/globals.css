@@ -102,3 +102,16 @@
  .board-detail{max-height:calc(100dvh - 12px);padding:10px}
  .board-detail-scroll{max-height:calc(100dvh - 130px)}
 }
+
+/* Who played what: seat color on the card, on every tile, and a glow on the last one. */
+.in-game .seat>div>strong{border-bottom:3px solid var(--seat-color,transparent);padding-bottom:2px}
+.last-tile{filter:drop-shadow(0 0 3px #fff3b0) drop-shadow(0 0 7px #ffd34d);animation:last-glow 1.6s ease-in-out infinite}
+@keyframes last-glow{50%{filter:drop-shadow(0 0 1px #fff3b0) drop-shadow(0 0 3px #ffd34d)}}
+.pass-marks{display:flex;flex-wrap:wrap;gap:3px;align-items:center;justify-content:center;font-size:9px;color:#ffd9c9}
+.pass-marks b{font-weight:700}
+.pass-marks i{font-style:normal;font-weight:900;font-size:12px;line-height:18px;min-width:18px;text-align:center;background:#a8402c;color:#fff}
+.victory-line{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px auto}
+.victory-line blockquote{margin:0;padding:10px 14px;max-width:270px;background:#ffe4a0;color:#493d25;border:3px solid var(--seat-color,#a8752c);font-weight:900;font-size:15px;line-height:1.4;text-align:left}
+.victory-line cite{display:block;margin-top:4px;font-size:10px;font-style:normal;font-weight:400}
+@media(prefers-reduced-motion:reduce){.last-tile{animation:none}}
+.seat-1 .pass-marks,.seat-3 .pass-marks{margin-bottom:14px}
